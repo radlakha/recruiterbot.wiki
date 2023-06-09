@@ -12,7 +12,7 @@ Here's what it should look like if the login was successful.
 We will now create a SQL database and server. This part has been automated using ARM template. 
 Run the following lines in the terminal
 
-`templateFile="/workspaces/RecruiterBot/DatabaseFunction/IaC/azuredeploy.json"`
+`templateFile="/workspaces/RecruiterBot/DatabaseFunction/IaC/azuredeploy.json"` <br> <br>
 `az deployment group create --name _template_name_ --resource-group _resource_group_name_ --template-file $templateFile --parameters serverName=_hiresmith12_ sqlDBName=_chatMessages_ administratorLogin=_username_ administratorLoginPassword=_password_ `
 
 Points to note:
