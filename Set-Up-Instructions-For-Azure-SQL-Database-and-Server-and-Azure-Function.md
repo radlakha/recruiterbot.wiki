@@ -16,7 +16,7 @@ Run the following lines in the terminal
 `az deployment group create --name *template_name*--resource-group *resource_group_name* --template-file $templateFile --parameters serverName=*hiresmith12* sqlDBName=*chatMessages* administratorLogin=*username* administratorLoginPassword=*password* `
 
 Points to note: <br>
-A. Please replace the values between * with the actual values corresponding to your Azure account, SQL sever and database name. Also make sure to set an administrator login and password (and remember it!) <br>
+A. Please replace the values marked by * with the actual values corresponding to your Azure account, SQL sever and database name (Remove the *). Also make sure to set an administrator login and password (and remember it!) <br>
 B. Please note that the path in templateFile is an absolute path (I tried a relative path but it wasn't working). While it won't matter if you run it on Codespaces, you will have to change it if you run it locally.<br>
 
 If your commands have been executed successfully, you should see this message in your terminal:
