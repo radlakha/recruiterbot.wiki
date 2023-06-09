@@ -13,7 +13,7 @@ We will now create a SQL database and server. This part has been automated using
 Run the following lines in the terminal
 
 `templateFile="/workspaces/RecruiterBot/DatabaseFunction/IaC/azuredeploy.json"`
-`az deployment group create --name _template_name_ --resource-group _resource_group_name_ --template-file $templateFile --parameters serverName=_hiresmith12_ sqlDBName=_chatMessages_ administratorLogin=_username_ administratorLoginPassword=_password_`
+`az deployment group create --name _template_name_ --resource-group _resource_group_name_ --template-file $templateFile --parameters serverName=_hiresmith12_ sqlDBName=_chatMessages_ administratorLogin=_username_ administratorLoginPassword=_password_ `
 
 Points to note:
 A. Please replace the italicized values with the actual values corresponding to your Azure account, SQL sever and database name. Also make sure to set an administrator login and password (and remember it!)
