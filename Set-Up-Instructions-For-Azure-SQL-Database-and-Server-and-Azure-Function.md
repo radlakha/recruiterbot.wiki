@@ -5,15 +5,13 @@ Run the following command in the terminal
 
 **Step 2:**
 Go ahead and login to your Azure account by running `az login` in the terminal
-![image](https://github.com/radlakha/recruiterbot/assets/80118039/a1041f89-f148-4916-935e-8ba83ada9b82)
-Here's what it should look like if the login was successful. 
 
 **Step 3:**
 We will now create a SQL database and server. This part has been automated using ARM template. 
 Run the following lines in the terminal
 
 `templateFile="/workspaces/RecruiterBot/DatabaseFunction/IaC/azuredeploy.json"` <br> <br>
-`az deployment group create --name *template_name*--resource-group *resource_group_name* --template-file $templateFile --parameters serverName=*hiresmith12* sqlDBName=*chatMessages* administratorLogin=*username* administratorLoginPassword=*password* `
+`az deployment group create --name *template_name* --resource-group *resource_group_name* --template-file $templateFile --parameters sqlDBName=*chatMessages* administratorLogin=*username* administratorLoginPassword=*password* `
 
 Points to note: <br>
 A. Please replace the values marked by * with the actual values corresponding to your Azure account, SQL sever and database name (Remove the *). Also make sure to set an administrator login and password (and remember it!) <br>
@@ -37,6 +35,12 @@ To make your life easier, go ahead and set up Azure Active Directory admin. You 
 
 Click on Set Admin and add yourself and save. 
 ![image](https://github.com/radlakha/recruiterbot/assets/80118039/6145d077-81c5-4646-9ea9-3d2b0999dbc5)
+
+Go to the Identity tab under Security <br>
+![image](https://github.com/radlakha/recruiterbot/assets/80118039/058e3fe6-1fd2-4fac-b299-b8b181a07f1a)
+
+Make sure system assigned identity is on <br>
+![image](https://github.com/radlakha/recruiterbot/assets/80118039/976a6df2-ee84-483e-a941-d5e456d12e6f)
 
 Note: This is an optional step but it makes authentication much easier. 
 
@@ -95,4 +99,5 @@ We will now add code to the Function App we have created on Azure. For that you 
 Here's what it should look like.<br>
 ![image](https://github.com/radlakha/recruiterbot/assets/80118039/dcdc6741-c858-46a9-8bcc-9b76e518a871)
 
-Sign into your Azure account in the Resources Section.
+Sign into your Azure account in the Resources Section. If you expand the workplace section, it should look something like this.<br>
+![image](https://github.com/radlakha/recruiterbot/assets/80118039/8a3527a1-9651-4aeb-bdad-c07b1709667b)
