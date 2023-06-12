@@ -65,3 +65,29 @@ If your commands have been executed successfully, you should see this message in
 ![image](https://github.com/radlakha/recruiterbot/assets/80118039/4e11e8ff-82ba-4af9-a67a-9049a1443aca)
 
 This template will create a Function App, a storage account (necessary to create a function app) and a dynamic App Service Plan. 
+
+**Step 8**
+We now need to connect the Function App with the SQL database.<br> 
+Head over to the SQL database. Click on Connection Strings under the Settings sections and copy the ADO.NET (Active Directory passwordless authentication) string (the string in the first box in the image below).<br> 
+Note that we set this up in Step 5. If we had not done so, we would need to use the SQL Authentication string which would need to have the username and password embedded in it. 
+
+![image](https://github.com/radlakha/recruiterbot/assets/80118039/3aa55cf6-0301-43cf-ad89-a9cef49c8e48)
+
+**Step 9**
+Now head over to the function you've created. Under the Settings tab, click on configuration. <br>
+![image](https://github.com/radlakha/recruiterbot/assets/80118039/6099deb9-d206-415d-aaef-b3c112aebc7e)
+
+<br> Click on New Application Setting<br>
+![image](https://github.com/radlakha/recruiterbot/assets/80118039/a8485991-cc51-415b-9dac-9c4ce1f86950)
+
+In the window that opens, add an SqlConnectionString
+![image](https://github.com/radlakha/recruiterbot/assets/80118039/c4edf10f-d366-4b8e-b9f0-ade493ddbf13)
+Paste the string obtained in step 8 in the value box. Save the settings.
+
+**Step 8**
+
+We will now add code to the Function App we have created on Azure. For that you should have the Azure extension installed in your VSCode. If you're using code spaces on this repository, it will be installed already.<br>
+Here's what it should look like.<br>
+![image](https://github.com/radlakha/recruiterbot/assets/80118039/dcdc6741-c858-46a9-8bcc-9b76e518a871)
+
+Sign into your Azure account in the Resources Section.
