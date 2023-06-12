@@ -82,7 +82,12 @@ Now head over to the function you've created. Under the Settings tab, click on c
 
 In the window that opens, add an SqlConnectionString
 ![image](https://github.com/radlakha/recruiterbot/assets/80118039/c4edf10f-d366-4b8e-b9f0-ade493ddbf13)
-Paste the string obtained in step 8 in the value box. Save the settings.
+Paste the string obtained in step 8 in the value box. Save the settings.<br>
+
+**Step 10**
+
+You will also need to enable system assigned identity in the function. To do so, go under identity, turn the status to on and save.<br>
+![image](https://github.com/radlakha/recruiterbot/assets/80118039/93b69e59-2453-436b-bed0-71fc003df94b) <br>
 
 **Step 8**
 
