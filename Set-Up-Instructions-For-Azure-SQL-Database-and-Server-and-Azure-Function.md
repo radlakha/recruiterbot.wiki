@@ -21,3 +21,28 @@ B. Please note that the path in templateFile is an absolute path (I tried a rela
 
 If your commands have been executed successfully, you should see this message in your terminal:
 ![image](https://github.com/radlakha/recruiterbot/assets/80118039/0f8e82b6-991c-4f73-8577-06b74597c484)
+
+<br>**Step 4:**
+Here are some steps you will have to take on your portal once you've created the SQL server.
+<br> 4.1 Click on the SQL Server and go to the Networking section under Security <br>
+![image](https://github.com/radlakha/recruiterbot/assets/80118039/f0a5c4e3-0719-4869-98cb-f2d907917cdf)
+
+<br> 4.2 Add you IP address here in the firewall settings and save it. 
+![image](https://github.com/radlakha/recruiterbot/assets/80118039/92ab3c97-a486-4f50-9162-5433be8058e8)
+
+<br>**Step 5:** 
+To make your life easier, go ahead and set up Azure Active Directory admin. You will find it in the Settings section.<br> <br>
+![image](https://github.com/radlakha/recruiterbot/assets/80118039/a971da2a-abb9-49fc-9666-5f61159b3f97)
+
+Click on Set Admin and add yourself and save. 
+![image](https://github.com/radlakha/recruiterbot/assets/80118039/6145d077-81c5-4646-9ea9-3d2b0999dbc5)
+
+Note: This is an optional step but it makes authentication much easier. 
+
+<br>**Step 6:**
+
+To ensure everything is set up correctly, you can now navigate to the database associated with the server and login using either of the two methods. Do this by navigating to the query editor section. <br>
+![image](https://github.com/radlakha/recruiterbot/assets/80118039/1733bfbb-e4bb-483d-add0-59e76afb60a3)
+
+The username and password for the SQL server authentication are the ones we created in Step 3 using the ARM template. <br>
+If the login is successful, you will now be able to access the query editor and run queries on the database. 
