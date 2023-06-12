@@ -17,7 +17,8 @@ Run the following lines in the terminal
 
 Points to note: <br>
 A. Please replace the values marked by * with the actual values corresponding to your Azure account, SQL sever and database name (Remove the *). Also make sure to set an administrator login and password (and remember it!) <br>
-B. Please note that the path in templateFile is an absolute path (I tried a relative path but it wasn't working). While it won't matter if you run it on Codespaces, you will have to change it if you run it locally.<br>
+B. The templateName can be any name which just marks the template we're using to make and identify the deployment used to make function resource.<br>
+C. Please note that the path in templateFile is an absolute path (I tried a relative path but it wasn't working). While it won't matter if you run it on Codespaces, you will have to change it if you run it locally.<br>
 
 If your commands have been executed successfully, you should see this message in your terminal:
 ![image](https://github.com/radlakha/recruiterbot/assets/80118039/0f8e82b6-991c-4f73-8577-06b74597c484)
@@ -46,3 +47,21 @@ To ensure everything is set up correctly, you can now navigate to the database a
 
 The username and password for the SQL server authentication are the ones we created in Step 3 using the ARM template. <br>
 If the login is successful, you will now be able to access the query editor and run queries on the database. 
+
+<br>**Step 7:**
+
+We will now create an Azure function which will help us make an API through which we can query our SQL database. This part has been automated using ARM template. 
+Run the following lines in the terminal
+
+`templateUri="/workspaces/RecruiterBot/DatabaseFunction/IaC/azurefunctiondeploy.json"` <br> <br>
+`az deployment group create --name *templateName* --resource-group *resource_group_name* --template-file $templateUri --parameters appName=*App_Name*`
+
+Points to note: <br>
+A. Please replace the values marked by * with the actual values corresponding to your Azure account(Remove the *).<br>
+B. The templateName can be any name which just marks the template we're using to make and identify the deployment used to make function resource.<br>
+C. Please note that the path in templateUri is an absolute path (I tried a relative path but it wasn't working). While it won't matter if you run it on Codespaces, you will have to change it if you run it locally.<br>
+
+If your commands have been executed successfully, you should see this message in your terminal:
+![image](https://github.com/radlakha/recruiterbot/assets/80118039/4e11e8ff-82ba-4af9-a67a-9049a1443aca)
+
+This template will create a Function App, a storage account (necessary to create a function app) and a dynamic App Service Plan. 
