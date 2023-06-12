@@ -93,7 +93,15 @@ Paste the string obtained in step 8 in the value box. Save the settings.<br>
 You will also need to enable system assigned identity in the function. To do so, go under identity, turn the status to on and save.<br>
 ![image](https://github.com/radlakha/recruiterbot/assets/80118039/93b69e59-2453-436b-bed0-71fc003df94b) <br>
 
-**Step 8**
+**Step 11**
+
+We will now need to run some queries on our database. Head over to the SQL database created in the portal and click on the Query Editor.
+![image](https://github.com/radlakha/recruiterbot/assets/80118039/b5c9dac1-e650-4972-859e-fc999776315c). Run SetUpQuery, CreateTable and InsertExample in order in the editor.<br> 
+At the end of it, we will have a table which looks like this <br>
+![image](https://github.com/radlakha/recruiterbot/assets/80118039/d7fdf245-d8bf-4b2a-b6ae-bba4516b9e95)
+
+ 
+**Step 12**
 
 We will now add code to the Function App we have created on Azure. For that you should have the Azure extension installed in your VSCode. If you're using code spaces on this repository, it will be installed already.<br>
 Here's what it should look like.<br>
