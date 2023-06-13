@@ -1,3 +1,4 @@
+Note: Please come to this WikiPage after completing all the steps in the [Set Up Instructions For Azure SQL Database and Server](https://github.com/radlakha/recruiterbot/wiki/Set-Up-Instructions-For-Azure-SQL-Database-and-Server) WikiPage.<br> 
 <br>**Step 1:**
 
 We will create an Azure function which will help us make an API through which we can query our SQL database. This part has been automated using ARM template. 
