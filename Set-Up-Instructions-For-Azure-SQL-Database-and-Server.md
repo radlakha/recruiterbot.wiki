@@ -54,4 +54,6 @@ If the login is successful, you will now be able to access the query editor and 
 
 <br>**Step 7:**
 
-Run the query to create a table in the query editor. Validate by inserting an example into the table.
+Run the query to create a table in the query editor. Validate by inserting an example into the table. 
+At the end of it, we will have a table which looks like this <br>
+![image](https://github.com/radlakha/recruiterbot/assets/80118039/d7fdf245-d8bf-4b2a-b6ae-bba4516b9e95)
